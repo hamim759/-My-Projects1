@@ -1,0 +1,5 @@
+body { background:#f4f6fa; color:#1f2937; }
+.hero { background:linear-gradient(120deg,#102a43,#176b87); }
+.form-card { max-width:520px; margin:25px auto; background:white; padding:30px; border-radius:16px; box-shadow:0 8px 30px rgba(15,23,42,.08); }
+.balance-card { background:linear-gradient(120deg,#0f766e,#115e59); color:white; padding:28px; border-radius:18px; }
+.card { border:0; border-radius:14px; box-shadow:0 4px 18px rgba(15,23,42,.05); }
